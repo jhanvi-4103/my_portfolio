@@ -1,9 +1,9 @@
 class AppConstants {
   // Personal Details - EDIT THESE WITH YOUR INFORMATION
-  static const String name = 'Jahan';
+  static const String name = 'Jahanvi Makwana';
   static const String title = 'Flutter Developer';
   static const String subtitle = 'Mobile App Developer | UI/UX Enthusiast';
-  
+
   static const List<String> roles = [
     'Flutter Developer',
     'Mobile App Developer',
@@ -22,17 +22,15 @@ coding, you'll find me exploring new technologies and contributing to the
 developer community.
 ''';
 
-  static const String email = 'your.email@example.com';
-  static const String github = 'https://github.com/yourusername';
-  static const String linkedin = 'https://linkedin.com/in/yourusername';
-  static const String twitter = 'https://twitter.com/yourusername';
-  static const String location = 'Your City, Country';
+  static const String email = 'workwithjhanvi@gmail.com';
+  static const String github = 'https://github.com/jhanvi-4103';
+  static const String linkedin =
+      'www.linkedin.com/in/makwana-jahanvi-83279826a';
+  static const String location = 'Ahmedabad, India';
 
   // Stats
-  static const String yearsExperience = '3+';
-  static const String projectsCompleted = '20+';
-  static const String happyClients = '15+';
-  static const String coffeeCups = '500+';
+  static const String yearsExperience = '1+';
+  static const String projectsCompleted = '4+';
 
   // Skills
   static const List<Map<String, dynamic>> skills = [
@@ -49,24 +47,18 @@ developer community.
   // Projects
   static const List<Map<String, dynamic>> projects = [
     {
-      'title': 'E-Commerce App',
-      'description': 'A full-featured shopping app with cart, payments, and order tracking.',
+      'title': 'Job search App',
+      'description':
+          'Job seeker Can Search Job, Apply Job and Save Job.Employee can Post Job and Manage Posted Jobs.',
       'image': 'assets/images/project1.png',
-      'technologies': ['Flutter', 'Firebase', 'Stripe'],
-      'github': 'https://github.com/yourusername/ecommerce-app',
-      'demo': 'https://play.google.com/store/apps/details?id=com.example',
+      'technologies': ['Flutter', 'Firebase'],
+      'github': 'https://github.com/jhanvi-4103/job-search.git',
     },
-    {
-      'title': 'Task Manager',
-      'description': 'Productivity app with reminders, categories, and cloud sync.',
-      'image': 'assets/images/project2.png',
-      'technologies': ['Flutter', 'SQLite', 'Provider'],
-      'github': 'https://github.com/yourusername/task-manager',
-      'demo': '',
-    },
+
     {
       'title': 'Weather App',
-      'description': 'Beautiful weather app with animations and 7-day forecasts.',
+      'description':
+          'Beautiful weather app with animations and 7-day forecasts.',
       'image': 'assets/images/project3.png',
       'technologies': ['Flutter', 'REST API', 'Lottie'],
       'github': 'https://github.com/yourusername/weather-app',
@@ -77,30 +69,30 @@ developer community.
       'description': 'Social platform with posts, stories, and real-time chat.',
       'image': 'assets/images/project4.png',
       'technologies': ['Flutter', 'Firebase', 'WebSocket'],
-      'github': 'https://github.com/yourusername/social-app',
-      'demo': '',
+    },
+    {
+      'title': 'Chat App',
+      'description': 'Real-time chat application with chats and media sharing.',
+      'image': 'assets/images/project2.png',
+      'technologies': ['Flutter', 'Firebase', 'Provider'],
     },
   ];
 
   // Experience
   static const List<Map<String, dynamic>> experience = [
     {
-      'role': 'Senior Flutter Developer',
-      'company': 'Tech Company',
-      'duration': '2022 - Present',
-      'description': 'Leading mobile development team, building scalable Flutter applications.',
-    },
-    {
-      'role': 'Flutter Developer',
-      'company': 'Startup Inc',
-      'duration': '2021 - 2022',
-      'description': 'Developed and maintained multiple Flutter apps with 100k+ downloads.',
+      'role': 'Jr.Flutter Developer',
+      'company': 'Sunbots Innovation LLP',
+      'duration': 'September 2025 - Present',
+      'description':
+          'Developed and maintained  Flutter apps with.',
     },
     {
       'role': 'Mobile Developer Intern',
-      'company': 'Digital Agency',
-      'duration': '2020 - 2021',
-      'description': 'Started mobile development journey, learned Flutter and Dart.',
+      'company': 'Muster Dekho',
+      'duration': 'January 2025 - June 2025',
+      'description':
+          'Started mobile development journey, learned Flutter and Dart.',
     },
   ];
 

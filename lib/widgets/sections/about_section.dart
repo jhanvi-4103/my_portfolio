@@ -306,8 +306,6 @@ class _StatsRow extends StatelessWidget {
     final stats = [
       {'value': AppConstants.yearsExperience, 'label': 'Years Experience'},
       {'value': AppConstants.projectsCompleted, 'label': 'Projects Completed'},
-      {'value': AppConstants.happyClients, 'label': 'Happy Clients'},
-      {'value': AppConstants.coffeeCups, 'label': 'Coffee Cups'},
     ];
 
     if (isMobile) {

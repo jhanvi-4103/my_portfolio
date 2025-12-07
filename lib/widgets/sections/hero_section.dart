@@ -4,6 +4,7 @@ import 'package:animated_text_kit/animated_text_kit.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/constants/app_constants.dart';
 import '../../core/utils/responsive.dart';
+import '../../core/utils/download_helper.dart';
 import '../common/animated_button.dart';
 import '../common/gradient_text.dart';
 import '../common/social_button.dart';
@@ -158,9 +159,7 @@ class HeroSection extends StatelessWidget {
                           text: 'Download CV',
                           icon: Icons.download_rounded,
                           isPrimary: false,
-                          onPressed: () {
-                            // TODO: Add resume download
-                          },
+                          onPressed: () => DownloadHelper.downloadResume(),
                         ),
                       ],
                     )
@@ -182,10 +181,6 @@ class HeroSection extends StatelessWidget {
                         const SizedBox(width: 16),
                         SocialButton.linkedin(
                           onTap: () => _launchUrl(AppConstants.linkedin),
-                        ),
-                        const SizedBox(width: 16),
-                        SocialButton.twitter(
-                          onTap: () => _launchUrl(AppConstants.twitter),
                         ),
                         const SizedBox(width: 16),
                         SocialButton.email(
@@ -272,7 +267,7 @@ class _AnimatedBackground extends StatelessWidget {
                 shape: BoxShape.circle,
                 gradient: RadialGradient(
                   colors: [
-                    AppColors.primaryPurple.withOpacity(isDark ? 0.3 : 0.15),
+                    AppColors.primaryPurple.withOpacity(isDark ? 0.3 : 0.25),
                     Colors.transparent,
                   ],
                 ),
@@ -298,7 +293,7 @@ class _AnimatedBackground extends StatelessWidget {
                 shape: BoxShape.circle,
                 gradient: RadialGradient(
                   colors: [
-                    AppColors.primaryPink.withOpacity(isDark ? 0.25 : 0.12),
+                    AppColors.primaryPink.withOpacity(isDark ? 0.25 : 0.2),
                     Colors.transparent,
                   ],
                 ),
@@ -324,7 +319,7 @@ class _AnimatedBackground extends StatelessWidget {
                 shape: BoxShape.circle,
                 gradient: RadialGradient(
                   colors: [
-                    AppColors.primaryBlue.withOpacity(isDark ? 0.2 : 0.1),
+                    AppColors.primaryBlue.withOpacity(isDark ? 0.2 : 0.18),
                     Colors.transparent,
                   ],
                 ),
